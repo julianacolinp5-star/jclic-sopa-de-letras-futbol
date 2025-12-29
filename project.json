@@ -1,0 +1,52 @@
+{
+  "title": "sopa de letras Futbol",
+  "author": "Juliana Colin (Estudiante)",
+  "date": "28/12/25",
+  "langCodes": [
+    "es"
+  ],
+  "languages": {
+    "es": "español"
+  },
+  "areaCodes": [
+    "ef",
+    "tec"
+  ],
+  "areas": {
+    "es": "Educación física, Tecnología"
+  },
+  "levelCodes": [
+    "PRI",
+    "SEC"
+  ],
+  "levels": {
+    "es": "Primaria (6-12), Secundaria (12-16)"
+  },
+  "description": {
+    "es": "Nada"
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "sopa_de_letras_futbol.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 1,
+  "mediaFiles": 5,
+  "totalSize": 56585,
+  "files": [
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "sopa_de_letras_futbol.jclic",
+    "sopa_de_letras_futbol.jclic.js"
+  ]
+}
